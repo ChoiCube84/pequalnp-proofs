@@ -1,6 +1,6 @@
 {
   "operation": "create",
-  "branch": "L-meta-143724",
-  "head_sha": "00aa9d64c553f46e2cb5ca452643ecc345649740",
-  "summary": "Realizes the truth table with five gates using `NOT ((x1 OR x5) AND x3 AND (NOT x4))`."
+  "branch": "L-meta-143267",
+  "head_sha": "4fea76a2de6501989fd9485ee7149a4af2615986",
+  "summary": "Realizes the truth table with four gates using `x0 OR (x2 AND NOT (x3 OR x5))`."
 }
