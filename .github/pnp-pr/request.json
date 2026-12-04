@@ -1,7 +1,6 @@
 {
   "operation": "create",
-  "branch": "L-meta-27235",
-  "head_sha": "601011ac9a2179512f1b319295c014607a0adebb",
-  "summary": "The 3-by-3 perfect-matching function needs at least 13 fan-in-two gates, so the prescribed opening cannot realize it with 12.",
-  "local_types": true
+  "branch": "L-meta-143724",
+  "head_sha": "00aa9d64c553f46e2cb5ca452643ecc345649740",
+  "summary": "Realizes the truth table with five gates using `NOT ((x1 OR x5) AND x3 AND (NOT x4))`."
 }
