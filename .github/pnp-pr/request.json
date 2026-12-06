@@ -1,6 +1,6 @@
 {
   "operation": "create",
-  "branch": "L-meta-143267",
-  "head_sha": "4fea76a2de6501989fd9485ee7149a4af2615986",
-  "summary": "Realizes the truth table with four gates using `x0 OR (x2 AND NOT (x3 OR x5))`."
+  "branch": "L-clb-758",
+  "head_sha": "9d9a6ebbc46056e684f4ce62db37ca1b7baa2cc3",
+  "summary": "Proves the exact gate count for depth-two k-clique circuits by matching a clique-enumeration circuit with lower bounds from minimal positive and maximal negative inputs."
 }
