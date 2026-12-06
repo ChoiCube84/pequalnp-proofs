@@ -1,6 +1,6 @@
 {
   "operation": "create",
-  "branch": "L-lib-27190",
-  "head_sha": "d2c852c03e6d5e3e9e6e3fe123cbd9e84832f832",
-  "summary": "Certify that the given 20-vertex graph has no proper 3-coloring."
+  "branch": "L-lib-27748",
+  "head_sha": "f15ff3dff70bf85cddfb50c42494996914aeadc6",
+  "summary": "Rule out the prescribed square NAE fold by bounding the number of used copies."
 }
