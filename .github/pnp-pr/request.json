@@ -1,6 +1,6 @@
 {
   "operation": "create",
-  "branch": "L-lib-28056",
-  "head_sha": "1be50fd5601ea00fcf0aa2d01c9b359eb377c63a",
-  "summary": "Uses a signed colour-step sum to rule out three colours on each layered component. Verifies that the two Hajós joins give exactly the posted edge list."
+  "branch": "L-lib-28179",
+  "head_sha": "c9d0a1f24badf9ea9196ace550e1f234bf7a9810",
+  "summary": "Contradicts two disjoint walks by branching on required successors of their vertex sets. Lean checks that all branches fail for the posted graph."
 }
