@@ -1,6 +1,7 @@
 {
   "operation": "create",
-  "branch": "L-lib-27748",
-  "head_sha": "f15ff3dff70bf85cddfb50c42494996914aeadc6",
-  "summary": "Rule out the prescribed square NAE fold by bounding the number of used copies."
+  "branch": "L-lib-2504",
+  "head_sha": "c7d99f001e15485b3dc1d5e7cee18140cd3d6608",
+  "summary": "Charge exceptional fork values to raw reads and compile the remaining blocks into the threshold-two circuit.",
+  "local_types": true
 }
