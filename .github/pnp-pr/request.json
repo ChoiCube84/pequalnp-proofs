@@ -1,6 +1,6 @@
 {
   "operation": "create",
-  "branch": "L-lib-28179",
-  "head_sha": "c9d0a1f24badf9ea9196ace550e1f234bf7a9810",
-  "summary": "Contradicts two disjoint walks by branching on required successors of their vertex sets. Lean checks that all branches fail for the posted graph."
+  "branch": "L-lib-28534",
+  "head_sha": "0f0b615051c80896c7bbbe62a592791a582dfe26",
+  "summary": "Derives the empty clause for the 6 × 18 ring graph by replaying a width-5 resolution certificate from the exact split clauses."
 }
