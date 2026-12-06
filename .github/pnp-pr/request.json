@@ -1,6 +1,6 @@
 {
   "operation": "create",
-  "branch": "L-lib-28534",
-  "head_sha": "0f0b615051c80896c7bbbe62a592791a582dfe26",
-  "summary": "Derives the empty clause for the 6 × 18 ring graph by replaying a width-5 resolution certificate from the exact split clauses."
+  "branch": "L-lib-1994",
+  "head_sha": "92bcdbbf94f3a08cfcc43939ef3d9c9ffe0834dc",
+  "summary": "Proves the two-state recurrence by a weight-preserving decomposition of planar pairings at their exposed endpoints."
 }
