@@ -1,6 +1,6 @@
 {
   "operation": "create",
-  "branch": "L-clb-758",
-  "head_sha": "9d9a6ebbc46056e684f4ce62db37ca1b7baa2cc3",
-  "summary": "Proves the exact gate count for depth-two k-clique circuits by matching a clique-enumeration circuit with lower bounds from minimal positive and maximal negative inputs."
+  "branch": "L-lib-27190",
+  "head_sha": "d2c852c03e6d5e3e9e6e3fe123cbd9e84832f832",
+  "summary": "Certify that the given 20-vertex graph has no proper 3-coloring."
 }
